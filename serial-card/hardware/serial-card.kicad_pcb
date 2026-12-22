@@ -240,7 +240,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8ba4fc14-8a92-4867-9e50-74af20d39503")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -404,7 +404,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/43ed4691-bc56-4cf1-a76f-018d400fde05")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -565,7 +565,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b7b70d00-33ba-4ead-87c1-a65456581413")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -768,7 +768,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ab3bf689-35d3-498e-b9f5-ba807e771bbc")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -971,7 +971,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/63b2af1f-0623-4c1c-acf2-c13dc4131c24")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1174,7 +1174,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5386c347-377d-49ba-98c4-eb3750d77dcf")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1377,7 +1377,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c32df687-8b52-47d0-ae53-b195cbb837ec")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1580,7 +1580,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/57eb3d91-d58c-4dd0-ac54-14127fae6af9")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1783,7 +1783,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/da64944d-34dc-4e3b-8888-e175526701b4")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1986,7 +1986,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d93e480e-8f90-4adf-8c7e-104430005949")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2079,7 +2079,7 @@
 			)
 		)
 	)
-	(footprint "qwiic-card:USB_C_Plug_CHIN-BAN_USBC1-AM-063"
+	(footprint "serial-card:USB_C_Plug_CHIN-BAN_USBC1-AM-063"
 		(layer "F.Cu")
 		(uuid "6c5b573e-63d3-49bc-bb15-984d55f88367")
 		(transform
@@ -2177,7 +2177,7 @@
 		(property ki_fp_filters "USB*C*Plug*")
 		(path "/18f413b9-e17d-4e90-bbe3-522a61df1724")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2407,7 +2407,7 @@
 			)
 		)
 	)
-	(footprint "qwiic-card:BootHoles_1x02_P2.54mm"
+	(footprint "serial-card:BootHoles_1x02_P2.54mm"
 		(layer "F.Cu")
 		(uuid "71080b5b-0f07-47fd-a53d-f747865c2bc8")
 		(transform
@@ -2465,7 +2465,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/06046b55-378b-4563-a739-b2cbd54adec3")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2641,7 +2641,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/51dcbd72-0432-4ad3-82d0-27cc082843d6")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2844,7 +2844,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8aac2094-d11b-4a3c-b2db-db806d9cf8ab")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2937,7 +2937,7 @@
 			)
 		)
 	)
-	(footprint "qwiic-card:PinSocket_hanxia_PM2.54-1x7P-WT_1x07_P2.54mm_Horizontal"
+	(footprint "serial-card:PinSocket_hanxia_PM2.54-1x7P-WT_1x07_P2.54mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "88a2e903-1171-46e6-a4c4-12e65f8ef8b4")
 		(transform
@@ -3035,7 +3035,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/69d71471-4141-45f3-bd31-53ec1aecd9c1")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3273,7 +3273,7 @@
 		(property ki_fp_filters "SOT?23?5*")
 		(path "/34b3ebb3-770c-4854-9777-4d6a917f88b4")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3720,7 +3720,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e6a6708e-41b4-4a51-9dd5-93ba34546092")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3923,7 +3923,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/14e08c8b-7bcc-40bd-b60b-da78159c75b1")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4087,7 +4087,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/288bf353-9d41-484e-8e4f-83290752972c")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4248,7 +4248,7 @@
 		(property ki_fp_filters "*QFN*20*3x3mm*P0.4mm*")
 		(path "/df957fb5-aea0-4b50-996b-b377620abac9")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4936,7 +4936,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/81761797-755f-4df4-b576-ac1f7678a8ed")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5139,7 +5139,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/47b64134-c100-4a82-b4c2-ecedcb62b15d")
 		(sheetname "/")
-		(sheetfile "qwiic-card.kicad_sch")
+		(sheetfile "serial-card.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5902,7 +5902,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Qwiic + SPI/UART card A"
+	(gr_text "Serial card A"
 		(at 139 149.5 0)
 		(layer "B.SilkS")
 		(uuid "19b1df8f-3557-40fa-9434-794ee7ab7956")

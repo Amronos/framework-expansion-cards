@@ -45,7 +45,7 @@ static const uint8_t config_descriptor[] = {
 
 static const struct { uint8_t length, type; uint16_t text[1]; } language = { 4, 3, { 0x0409 } };
 STRING_DESCRIPTOR( manufacturer, u"Amronos" );
-STRING_DESCRIPTOR( product, u"Qwiic + SPI/UART card" );
+STRING_DESCRIPTOR( product, u"Serial card" );
 STRING_DESCRIPTOR( serial, u"A" );
 
 static const struct descriptor_list_struct

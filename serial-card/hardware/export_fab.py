@@ -7,7 +7,7 @@ import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).parent
-BOARD = HERE / "qwiic-card.kicad_pcb"
+BOARD = HERE / "serial-card.kicad_pcb"
 FAB = HERE / "fab"
 LAYERS = "F.Cu,B.Cu,F.Paste,F.Mask,B.Mask,F.SilkS,B.SilkS,Edge.Cuts"
 
@@ -36,7 +36,7 @@ with tempfile.TemporaryDirectory() as tmp:
         "--fields", "MPN,Reference,Footprint,LCSC Part #",
         "--labels", "Comment,Designator,Footprint,LCSC Part #",
         "--group-by", "LCSC Part #", "--ref-range-delimiter", "",
-        "-o", bom, HERE / "qwiic-card.kicad_sch",
+        "-o", bom, HERE / "serial-card.kicad_sch",
     )
     with bom.open(encoding="utf-8") as f:
         placed = {ref for row in csv.DictReader(f) for ref in row["Designator"].split(",")}

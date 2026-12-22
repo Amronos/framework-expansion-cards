@@ -5,7 +5,7 @@
 	(uuid "9376f8b4-7a4a-4e88-aa76-cd4284515431")
 	(paper "A4")
 	(title_block
-		(title "Qwiic + SPI/UART expansion card")
+		(title "Serial expansion card")
 		(date "2026-12-22")
 		(rev "A")
 	)
@@ -2377,7 +2377,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qwiic-card:CH32X035F8U6"
+		(symbol "serial-card:CH32X035F8U6"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3656,7 +3656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "qwiic-card:BootHoles_1x02_P2.54mm"
+		(property "Footprint" "serial-card:BootHoles_1x02_P2.54mm"
 			(at 81.28 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3696,7 +3696,7 @@
 			(uuid "f220c756-3845-45a8-a78d-52db1e096af4")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "J4")
 					(unit 1)
@@ -3773,7 +3773,7 @@
 			(uuid "24c0f9e7-db74-4aa6-8b37-6f288afa30f6")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR07")
 					(unit 1)
@@ -3872,7 +3872,7 @@
 			(uuid "94bdfc03-04b5-4662-aa7c-c1f167287cd2")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "C2")
 					(unit 1)
@@ -3913,7 +3913,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "qwiic-card:USB_C_Plug_CHIN-BAN_USBC1-AM-063"
+		(property "Footprint" "serial-card:USB_C_Plug_CHIN-BAN_USBC1-AM-063"
 			(at 54.61 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4004,7 +4004,7 @@
 			(uuid "2c7915a5-0785-4caa-8add-a57b36db5a01")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "J1")
 					(unit 1)
@@ -4081,7 +4081,7 @@
 			(uuid "f067f6dc-a181-4b87-b472-9d5a9c0c9e35")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR15")
 					(unit 1)
@@ -4154,7 +4154,7 @@
 			)
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "H1")
 					(unit 1)
@@ -4231,7 +4231,7 @@
 			(uuid "587e47c8-a6eb-4bbc-9786-cbb00e2e2f1d")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR08")
 					(unit 1)
@@ -4337,7 +4337,7 @@
 			(uuid "79a5d570-9a24-4d86-908f-13c49c48897b")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "U1")
 					(unit 1)
@@ -4410,7 +4410,7 @@
 			)
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "H2")
 					(unit 1)
@@ -4515,7 +4515,7 @@
 			(uuid "4c9774e8-ec54-4626-9fea-143cea80a111")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "J2")
 					(unit 1)
@@ -4592,7 +4592,7 @@
 			(uuid "57a6d6ef-25ed-45a9-bdb2-4a9777665cc0")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR01")
 					(unit 1)
@@ -4691,7 +4691,7 @@
 			(uuid "da690160-0696-4ca3-bf7e-40c17eb3ee87")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R7")
 					(unit 1)
@@ -4790,7 +4790,7 @@
 			(uuid "1782599a-62e1-4476-9ea1-5f94d9181da0")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R9")
 					(unit 1)
@@ -4867,7 +4867,7 @@
 			(uuid "1dfcec14-5391-43dd-a4a5-f26828047095")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR13")
 					(unit 1)
@@ -4944,7 +4944,7 @@
 			(uuid "87a20356-b754-4312-b23e-4f8181f1c36c")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR11")
 					(unit 1)
@@ -5043,7 +5043,7 @@
 			(uuid "8420ab2a-2347-428f-b6b9-b3b265fdfa7a")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R4")
 					(unit 1)
@@ -5142,7 +5142,7 @@
 			(uuid "28dd55da-6b4d-4d77-9f35-6eae95552ae4")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R3")
 					(unit 1)
@@ -5219,7 +5219,7 @@
 			(uuid "da85e524-240e-4fef-97b3-2a7ccf7d4368")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR18")
 					(unit 1)
@@ -5260,7 +5260,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "qwiic-card:PinSocket_hanxia_PM2.54-1x7P-WT_1x07_P2.54mm_Horizontal"
+		(property "Footprint" "serial-card:PinSocket_hanxia_PM2.54-1x7P-WT_1x07_P2.54mm_Horizontal"
 			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5333,7 +5333,7 @@
 			(uuid "413160dd-034b-4eb3-9b22-e7e5d202ba9a")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "J3")
 					(unit 1)
@@ -5410,7 +5410,7 @@
 			(uuid "b8d74a2d-2445-4d66-924d-7f54d88f9958")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR06")
 					(unit 1)
@@ -5487,7 +5487,7 @@
 			(uuid "1b4c2774-3fc1-44ab-abbc-b5b1e9b8f98b")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR10")
 					(unit 1)
@@ -5564,7 +5564,7 @@
 			(uuid "be7d9a05-827a-4e55-943c-ab4fcaced3b5")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR16")
 					(unit 1)
@@ -5641,7 +5641,7 @@
 			(uuid "e793e550-0812-44f8-96c4-0a62e82718b8")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR03")
 					(unit 1)
@@ -5740,7 +5740,7 @@
 			(uuid "1204529e-31f8-4a32-8ae2-47081ed6c82e")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "C1")
 					(unit 1)
@@ -5818,7 +5818,7 @@
 			(uuid "a3c6f588-155c-4a73-a521-5ab0bf369f6b")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#FLG05")
 					(unit 1)
@@ -5917,7 +5917,7 @@
 			(uuid "fa655798-ae21-4200-899c-88a3bf1a8d33")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R6")
 					(unit 1)
@@ -6016,7 +6016,7 @@
 			(uuid "39bf7c25-830f-4a10-a848-0bbfc48b3674")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R10")
 					(unit 1)
@@ -6093,7 +6093,7 @@
 			(uuid "667eac5a-1e0c-4f88-ab23-aeb618ef7298")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR12")
 					(unit 1)
@@ -6192,7 +6192,7 @@
 			(uuid "0e2d7f0b-a07e-44c3-b0ca-3d1b743d6f7d")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R8")
 					(unit 1)
@@ -6291,7 +6291,7 @@
 			(uuid "185f816b-a1f4-4ead-97bb-9bef49268818")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R11")
 					(unit 1)
@@ -6369,7 +6369,7 @@
 			(uuid "8bdbc9ca-757f-4dff-b1c0-e0a4f464317e")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#FLG02")
 					(unit 1)
@@ -6446,7 +6446,7 @@
 			(uuid "451a6855-ee96-40e8-83fb-07ac285357f4")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR04")
 					(unit 1)
@@ -6545,7 +6545,7 @@
 			(uuid "b19478b0-6ab8-4b76-a65b-6946825251b7")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R1")
 					(unit 1)
@@ -6622,7 +6622,7 @@
 			(uuid "4c492b1d-a68f-4d35-9d95-e17272fdf1f0")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR09")
 					(unit 1)
@@ -6699,7 +6699,7 @@
 			(uuid "563747fe-73bf-4632-a505-01056658929d")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR17")
 					(unit 1)
@@ -6776,7 +6776,7 @@
 			(uuid "a6d4b14e-e59b-40ba-9e74-82e705a8ef1a")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "#PWR14")
 					(unit 1)
@@ -6875,7 +6875,7 @@
 			(uuid "cc8aa759-a83a-4de5-a7d5-450b55bc05d6")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R2")
 					(unit 1)
@@ -6974,7 +6974,7 @@
 			(uuid "6e9fb9da-e42a-421d-923a-80f3d3715c42")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "C3")
 					(unit 1)
@@ -6983,7 +6983,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qwiic-card:CH32X035F8U6")
+		(lib_id "serial-card:CH32X035F8U6")
 		(at 190.5 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -7130,7 +7130,7 @@
 			(uuid "60290b56-d871-40f9-b411-4c18709750d3")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "U2")
 					(unit 1)
@@ -7229,7 +7229,7 @@
 			(uuid "b5be600a-d422-44b0-992f-66fd9702799f")
 		)
 		(instances
-			(project "qwiic-card"
+			(project "serial-card"
 				(path "/9376f8b4-7a4a-4e88-aa76-cd4284515431"
 					(reference "R5")
 					(unit 1)

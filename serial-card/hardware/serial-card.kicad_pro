@@ -626,7 +626,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "qwiic-card.kicad_pro",
+    "filename": "serial-card.kicad_pro",
     "version": 4
   },
   "net_settings": {
@@ -827,7 +827,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "qwiic-card.kicad_sch",
+        "filename": "serial-card.kicad_sch",
         "name": "",
         "uuid": "9376f8b4-7a4a-4e88-aa76-cd4284515431"
       }
