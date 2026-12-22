@@ -19,5 +19,5 @@
 	(pad "5" smd rect (at 2.54 0) (size 1.02 3) (layers "F.Cu" "F.Mask" "F.Paste"))
 	(pad "6" smd rect (at 5.08 0) (size 1.02 3) (layers "F.Cu" "F.Mask" "F.Paste"))
 	(pad "7" smd rect (at 7.62 0) (size 1.02 3) (layers "F.Cu" "F.Mask" "F.Paste"))
-	(model "${KIPRJMOD}/lib/3d/HX-PM2.54-1x7P-WT.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${KIPRJMOD}/lib/3d/HX-PM2.54-1x7P-WT.step" (offset (xyz 0 -6.65 1.27)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )
