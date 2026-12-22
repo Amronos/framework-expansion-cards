@@ -1,7 +1,7 @@
-# Framework expansion cards
+# Framework Expansion Cards
 
-Hardware projects for Framework Laptop expansion card slots.
+Some custom framework expansion cards
 
 | Card | What it does |
 |---|---|
-| [qwiic-card](qwiic-card) | Connects I2C, SPI and UART sensors through a Qwiic connector and a 7-pin socket. See its [assembly guide](qwiic-card/ASSEMBLY.md) and [BOM](qwiic-card/BOM.md). |
+| [qwiic-card](qwiic-card) | Connect devices communicating over I2C, SPI, and UART. |
