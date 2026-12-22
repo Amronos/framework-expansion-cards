@@ -8,15 +8,8 @@
 #define FUSB_EP1_MODE USBFS_EP_MODE_TX
 #define FUSB_EP2_MODE USBFS_EP_MODE_RX
 #define FUSB_EP3_MODE USBFS_EP_MODE_TX
-#define FUSB_SUPPORTS_SLEEP 0
 #define FUSB_HID_INTERFACES 0
-#define FUSB_CURSED_TURBO_DMA 0
-#define FUSB_HID_USER_REPORTS 0
-#define FUSB_IO_PROFILE 0
-#define FUSB_USE_HPE 0
 #define FUSB_USER_HANDLERS 1
-#define FUSB_USE_DMA7_COPY 0
-#define FUSB_VDD_5V FUNCONF_USE_5V_VDD
 
 #include "usb_defines.h"
 
@@ -47,17 +40,10 @@ static const uint8_t config_descriptor[] = {
 	7, 5, 0x83, 2, 64, 0, 0,
 };
 
-struct string_descriptor
-{
-	uint8_t length;
-	uint8_t type;
-	uint16_t text[];
-};
-
 #define STRING_DESCRIPTOR( name, value ) \
-	static const struct string_descriptor name __attribute__( ( section( ".rodata" ) ) ) = { sizeof( value ), 3, value }
+	static const struct { uint8_t length, type; uint16_t text[sizeof( value ) / 2 - 1]; } name = { sizeof( value ), 3, value }
 
-static const struct string_descriptor language __attribute__( ( section( ".rodata" ) ) ) = { 4, 3, { 0x0409 } };
+static const struct { uint8_t length, type; uint16_t text[1]; } language = { 4, 3, { 0x0409 } };
 STRING_DESCRIPTOR( manufacturer, u"Amronos" );
 STRING_DESCRIPTOR( product, u"Qwiic + SPI/UART card" );
 STRING_DESCRIPTOR( serial, u"A" );
@@ -70,9 +56,9 @@ static const struct descriptor_list_struct
 } descriptor_list[] = {
 	{ 0x00000100, device_descriptor, sizeof( device_descriptor ) },
 	{ 0x00000200, config_descriptor, sizeof( config_descriptor ) },
-	{ 0x00000300, (const uint8_t *)&language, 4 },
-	{ 0x04090301, (const uint8_t *)&manufacturer, sizeof( u"Amronos" ) },
-	{ 0x04090302, (const uint8_t *)&product, sizeof( u"Qwiic + SPI/UART card" ) },
-	{ 0x04090303, (const uint8_t *)&serial, sizeof( u"A" ) },
+	{ 0x00000300, (const uint8_t *)&language, sizeof( language ) },
+	{ 0x04090301, (const uint8_t *)&manufacturer, sizeof( manufacturer ) },
+	{ 0x04090302, (const uint8_t *)&product, sizeof( product ) },
+	{ 0x04090303, (const uint8_t *)&serial, sizeof( serial ) },
 };
 #define DESCRIPTOR_LIST_ENTRIES ( sizeof( descriptor_list ) / sizeof( descriptor_list[0] ) )
