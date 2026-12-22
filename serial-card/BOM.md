@@ -11,7 +11,7 @@ Quantities are for one card. Prices are JLCPCB's for a 5-card order, checked on 
 | U2 | 1 | WCH RISC-V MCU | CH32X035F8U6 | C42442062 | $0.541 | Extended | 13,838 |
 | U1 | 1 | MICRONE 3.3 V regulator | ME6211C33M5G-N | C82942 | $0.054 | Extended | 187,353 |
 | J1 | 1 | CHIN-BAN USB-C plug | USBC1-AM-063 | C50305670 | $0.594 | Extended | 474 |
-| J2 | 1 | JST SH 4-pin Qwiic socket | SM04B-SRSS-TB(LF)(SN) | C160404 | $0.226 | Extended | 58,123 |
+| J2 | 1 | JST SH 4-pin Qwiic connector | SM04B-SRSS-TB(LF)(SN) | C160404 | $0.226 | Extended | 58,123 |
 | J3 | 1 | hanxia 7-pin 2.54 mm socket | HX PM2.54-1x7P WT | C46061771 | $0.220 | Extended | 294 |
 | C1, C2 | 2 | 4.7 µF 16 V X5R 0603 | CL10A475KO8NNNC | C19666 | $0.014 | Basic | 3,089,132 |
 | C3 | 1 | 100 nF 16 V X7R 0402 | CL05B104KO5NNNC | C1525 | $0.002 | Basic | 27,829,959 |

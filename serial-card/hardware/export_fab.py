@@ -11,7 +11,7 @@ BOARD = HERE / "serial-card.kicad_pcb"
 FAB = HERE / "fab"
 LAYERS = "F.Cu,B.Cu,F.Paste,F.Mask,B.Mask,F.SilkS,B.SilkS,Edge.Cuts"
 
-# JLCPCB's library draws this part turned from KiCad's footprint.
+# JLCPCB's library rotates this part relative to KiCad's footprint.
 ROTATION_OFFSETS = {"U1": 270}
 
 

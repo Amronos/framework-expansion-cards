@@ -35,13 +35,13 @@ The lid's window sits over the BOOT holes, so you can still reach them.
 
 ## Test
 
-Connect an I2C sensor to the Qwiic connector, then open the card's serial port with `pio device monitor`. The card lists the I2C addresses it finds every second:
+Connect an I2C sensor to the Qwiic connector, then open the card's serial port with `pio device monitor`. Every second, the card prints the I2C addresses it finds:
 
 ```
 0 found
 0x76 1 found
 ```
 
-This firmware doesn't use the SPI/UART socket yet.
+This firmware doesn't use the 7-pin socket yet.
 
 Both ports supply 3.3 V only. Don't connect a sensor that drives its signals at 5 V. Keep the total draw under about 150 mA, because the regulator overheats above that.

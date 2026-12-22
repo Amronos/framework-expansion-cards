@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include "fsusb.c"
 
-// ch32fun's pin helpers only reach pins 0 to 15, so these use the extended port C registers.
+// ch32fun's pin helpers only reach pins 0 to 15, so the helpers below use the extended port C registers.
 #define SDA_PIN 18
 #define SCL_PIN 19
 
@@ -28,7 +28,7 @@ static int is_high( int pin )
 	return ( GPIOC->INDR >> pin ) & 1;
 }
 
-// Hardware I2C is broken on chips whose lot number has 0 as its fifth digit from the end.
+// Hardware I2C is broken on chips whose lot number has 0 as its fifth digit from the end, so static_i2c.h bit-bangs it.
 #define DELAY1 Delay_Us( 2 );
 #define DELAY2 Delay_Us( 4 );
 #define DSCL_IHIGH release( SCL_PIN );
