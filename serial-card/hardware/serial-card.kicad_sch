@@ -3859,12 +3859,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C19666"
-			(at 129.54 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "5f889c27-febb-4bd1-a5d7-5d0b6149cc7e")
 		)
@@ -3953,12 +3947,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "USBC1-AM-063"
-			(at 50.8 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C50305670"
 			(at 50.8 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4315,12 +4303,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C82942"
-			(at 114.3 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "c5ec94de-2fe7-440f-b785-62dc70aea7f9")
 		)
@@ -4491,12 +4473,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "SM04B-SRSS-TB(LF)(SN)"
-			(at 256.54 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C160404"
 			(at 256.54 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4678,12 +4654,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 215.9 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "2c5920b6-c53a-4714-919c-65d2a13252fe")
 		)
@@ -4772,12 +4742,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF5101TCE"
-			(at 226.06 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C25905"
 			(at 226.06 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5030,12 +4994,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 215.9 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "4b6d5fb8-a4e3-469d-bd3e-6380a90c1aa7")
 		)
@@ -5124,12 +5082,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF1000TCE"
-			(at 215.9 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C25076"
 			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5300,12 +5252,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "HX PM2.54-1x7P WT"
-			(at 256.54 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C46061771"
 			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5727,12 +5673,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C19666"
-			(at 93.98 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "2c7b3b0d-9df1-4c5d-a24c-9114c33ad4d4")
 		)
@@ -5904,12 +5844,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 215.9 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "e55a18b6-d14c-4879-9175-df107fea3494")
 		)
@@ -5998,12 +5932,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF5101TCE"
-			(at 236.22 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C25905"
 			(at 236.22 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6179,12 +6107,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 215.9 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "08811710-d402-49b2-9a89-b860c9ef317d")
 		)
@@ -6273,12 +6195,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF5101TCE"
-			(at 71.12 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C25905"
 			(at 71.12 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6527,12 +6443,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF5101TCE"
-			(at 81.28 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C25905"
 			(at 81.28 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6862,12 +6772,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 215.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "e84806ae-71d5-4450-b818-65fb7b56de0a")
 		)
@@ -6961,12 +6865,6 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part #" "C1525"
-			(at 213.36 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
 		(pin "1"
 			(uuid "7cac3763-2edd-4c76-b3b2-f246868505cf")
 		)
@@ -7055,12 +6953,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "CH32X035F8U6"
-			(at 190.5 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C42442062"
 			(at 190.5 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7211,12 +7103,6 @@
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF1000TCE"
-			(at 215.9 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part #" "C25076"
 			(at 215.9 83.82 0)
 			(hide yes)
 			(show_name no)

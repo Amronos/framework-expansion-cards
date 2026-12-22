@@ -2,12 +2,10 @@
 
 ## Order the board
 
-1. Open `hardware/serial-card.kicad_pro` in KiCad. Export the Gerbers, drill files and component placement file from the PCB, and the BOM from the schematic. Include the `LCSC Part #` field in the BOM.
-2. Upload the zipped Gerbers and drill files to JLCPCB. Set 2 layers and 0.8 mm thickness.
-3. Turn on PCB assembly for the top side, with the Economic type. If JLCPCB rejects a part for Economic, use Standard, which costs more.
-4. Upload the BOM and placement file. Leave H1, H2 and J4 unplaced, because they are only holes.
-5. In the placement preview, set U1's rotation to 90°. KiCad exports 180°, but JLCPCB's library rotates this part differently.
-6. Check that pin 1 of U1 and U2 matches the board, that J1 points off the board, and that J2 and J3 open toward the opposite edge.
+1. Open `hardware/serial-card.kicad_pro` in KiCad. Export the Gerbers, drill files and component placement file from the PCB, and the component list from the schematic. Include the `MPN` field in the list.
+2. Order a 2-layer board, 0.8 mm thick, with the top side assembled. The USB plug only fits a 0.8 mm board.
+3. Leave H1, H2 and J4 unplaced, because they are only holes.
+4. Check the manufacturer's placement preview. Pin 1 of U1 and U2 must match the board, J1 must point off the board, and J2 and J3 must open toward the opposite edge. Correct any part that is rotated, especially U1.
 
 ## Print the case
 

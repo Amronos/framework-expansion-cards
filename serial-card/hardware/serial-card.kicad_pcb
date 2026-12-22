@@ -224,19 +224,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25905"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7dea5709-2064-4ac9-8c58-68a5865f2a3e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/8ba4fc14-8a92-4867-9e50-74af20d39503")
 		(sheetname "/")
@@ -549,19 +536,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25905"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ed889c45-9bfe-4e94-bee8-9eec88d27022")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/b7b70d00-33ba-4ead-87c1-a65456581413")
 		(sheetname "/")
@@ -745,19 +719,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8d6f0522-a446-4752-b34b-3c47fa233748")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25076"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cbf24dd2-b5fb-4eee-b451-67599874569f")
 			(effects
 				(font
 					(size 1 1)
@@ -955,19 +916,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e9a86e65-e3ca-4bf4-9054-bfedf84bc4d8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/63b2af1f-0623-4c1c-acf2-c13dc4131c24")
 		(sheetname "/")
@@ -1151,19 +1099,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ebc89b37-0942-4859-a60f-76e636e7c248")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25905"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "93cffcba-d40f-4bc1-9978-3c8a99305814")
 			(effects
 				(font
 					(size 1 1)
@@ -1361,19 +1296,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25905"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4a8cd109-26c3-4d82-90e6-7da6160de54c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/c32df687-8b52-47d0-ae53-b195cbb837ec")
 		(sheetname "/")
@@ -1557,19 +1479,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2741c140-9a32-40c7-9cbc-c98abe86f6fb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25076"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5dd2864c-8c80-4eb6-93c0-76d6046e1b65")
 			(effects
 				(font
 					(size 1 1)
@@ -1767,19 +1676,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d4abf449-851c-4d3a-bd12-04f78ea31f34")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/da64944d-34dc-4e3b-8888-e175526701b4")
 		(sheetname "/")
@@ -1970,19 +1866,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d90d26f9-2efc-48cd-aca4-373b428f46a7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/d93e480e-8f90-4adf-8c7e-104430005949")
 		(sheetname "/")
@@ -2154,19 +2037,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "465111d4-cd60-4d62-9449-197c1938c04a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C50305670"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3c09e141-a7ed-4ace-bcdf-b63bdb3dc184")
 			(effects
 				(font
 					(size 1 1)
@@ -2625,19 +2495,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "34bb5ad3-9203-4550-b6e2-d28f85335a42")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/51dcbd72-0432-4ad3-82d0-27cc082843d6")
 		(sheetname "/")
@@ -2828,19 +2685,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e42066ac-6418-403d-b34d-238a0a0ddd5a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/8aac2094-d11b-4a3c-b2db-db806d9cf8ab")
 		(sheetname "/")
@@ -3012,19 +2856,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e9376321-fdc5-472c-b8ad-85bc7c8c6883")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C46061771"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a1017088-cdb5-414e-a916-8c8e009ce077")
 			(effects
 				(font
 					(size 1 1)
@@ -3250,19 +3081,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d57eceb1-ff24-4366-ba02-9e2798d797c0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C82942"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c69aa26b-80d5-4087-8fed-fcf53298eaaa")
 			(effects
 				(font
 					(size 1 1)
@@ -3704,19 +3522,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25076"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "22102aec-510b-424a-9211-32471eed91b7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/e6a6708e-41b4-4a51-9dd5-93ba34546092")
 		(sheetname "/")
@@ -3900,19 +3705,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f8ebdccc-138e-4fea-be0b-7a0ef677078d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C19666"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "df50c8ad-d69d-4fec-ac44-5761262ecf49")
 			(effects
 				(font
 					(size 1 1)
@@ -4225,19 +4017,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "25e35512-bfd2-4378-bb3d-a4703879418a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C42442062"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8abe648c-50a8-4f68-a604-b586ccfd62f2")
 			(effects
 				(font
 					(size 1 1)
@@ -4920,19 +4699,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C19666"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ff79bfde-3fb6-43fb-a8ef-c3e5813fbb25")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/81761797-755f-4df4-b576-ac1f7678a8ed")
 		(sheetname "/")
@@ -5116,19 +4882,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "13bd8d18-6a14-47e1-8ee2-43967f5e6344")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part #" "C160404"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ed82a595-bc04-4a67-89c7-1cf44a7efccf")
 			(effects
 				(font
 					(size 1 1)
