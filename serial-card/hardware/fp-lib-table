@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "serial-card") (type "KiCad") (uri "${KIPRJMOD}/lib/serial-card.pretty") (options "") (descr ""))
+)
