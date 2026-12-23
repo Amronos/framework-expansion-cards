@@ -5,3 +5,6 @@
 fp-info-cache
 _autosave-*
 .pio/
+__pycache__/
+promo/build/
+promo/*.mp4
