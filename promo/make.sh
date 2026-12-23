@@ -9,8 +9,8 @@ FONTS=https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb
 fetch build/fonts/inter.ttf "$FONTS/inter/Inter%5Bopsz,wght%5D.ttf"
 fetch build/fonts/mono.ttf "$FONTS/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf"
 # Laptop model by Framework Computer, CC BY 4.0.
-fetch build/fw/fw13.stp "https://raw.githubusercontent.com/FrameworkComputer/Framework-Laptop-13/e5bd4da7a14611935891c867dc40ae83ea8f6297/Framework%20Laptop%2013%20CAD.stp"
-[ -f build/fw/fw13.glb ] || uv run -q --python 3.12 --with cadquery-ocp==8.0.1.1.0 python step_to_glb.py build/fw/fw13.stp build/fw/fw13.glb 0.05
+fetch build/fw/fw13pro.stp "https://raw.githubusercontent.com/FrameworkComputer/Framework-Laptop-13/f09bb7e2e7dfc6ac78a091f5b1e58a3904282dbe/Framework%20Laptop%2013%20Pro%20CAD.stp"
+[ -f build/fw/fw13pro.glb ] || uv run -q --python 3.12 --with cadquery-ocp==8.0.1.1.0 python step_to_glb.py build/fw/fw13pro.stp build/fw/fw13pro.glb 0.05
 
 PCB=../serial-card/hardware/serial-card.kicad_pcb
 kicad-cli pcb export glb "$PCB" -o build/board.glb -f --include-tracks --include-pads --include-zones --include-silkscreen --include-soldermask --subst-models

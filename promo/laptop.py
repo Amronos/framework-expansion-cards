@@ -17,14 +17,15 @@ JUMPERS = [17 + i * 0.25 for i in range(7)]
 QWIIC = 20.0
 SENSOR = 21.5
 PULSE = (21.6, 23.3)
-DESK = -1.335
+DESK = -1.37
 
 # ---------- laptop ----------
-bpy.ops.import_scene.gltf(filepath=f"{BUILD}/fw/fw13.glb")
+bpy.ops.import_scene.gltf(filepath=f"{BUILD}/fw/fw13pro.glb")
 bpy.context.view_layer.update()
-alu = material("aluminium", (0.64, 0.65, 0.67), 0.36, 0.55)
-alu_dark = material("touchpad", (0.45, 0.46, 0.48), 0.3, 0.5)
+graphite = material("graphite", (0.05, 0.052, 0.058), 0.38, 0.6)
+touchpad = material("touchpad", (0.03, 0.031, 0.035), 0.3, 0.3)
 black = material("bezel", (0.012, 0.012, 0.013), 0.42)
+matte = material("matte bezel", (0.008, 0.008, 0.009), 0.6, Specular_IOR_Level=0.12)
 keycap = material("keycap", (0.016, 0.016, 0.018), 0.5)
 
 screen = bpy.data.materials.new("screen")
@@ -49,44 +50,41 @@ l.new(tex.outputs["Color"], bsdf.inputs["Emission Color"])
 bsdf.inputs["Emission Strength"].default_value = 1.7
 
 
-def is_lid(o):
-    while o:
-        if "LCD_ASM" in o.name:
-            return True
-        o = o.parent
-    return False
-
-
 HINGE = Vector((0, -0.62, -0.29))
 hinge = bpy.data.objects.new("hinge", None)
 hinge.location = HINGE
 hinge.rotation_euler = (math.radians(-112), 0, 0)
 scene.collection.objects.link(hinge)
-meshes = [(o, is_lid(o)) for o in bpy.data.objects if o.type == "MESH"]
+BASE = {"SAKURA_LOG_UP_AL": graphite, "LFP30_LOG_D_AL": graphite, "HAPTIC_MODULE": touchpad, "KB_283": keycap, "FPR_ASSY": black,
+        "FOOT_RUB": black, "RF_METAL_MESH": black, "IO_CARD_BRK": graphite, "IO_LATCH": black, "CARD_LENS": black}
+LID = {"LCD_COVER_AL": graphite, "LCD_BEZEL": matte, "135LCM": screen, "CAMERA_BTN_1": matte, "MIC_BTN_1": matte, "LENS_1": matte,
+       "POC_P_13_LCD_HINGE_PLATE": graphite}
 keys = []
-for o, lid in meshes:
-    name = o.name
-    if "SD_CARD" in name:
+for o in [o for o in bpy.data.objects if o.type == "MESH"]:
+    found = next(((mat, side is LID) for side in (BASE, LID) for part, mat in side.items() if part in o.name), None)
+    # The model stacks supplier variants of the input cover. One is enough.
+    if not found or "JYT" in o.name or "LITEON" in o.name:
         bpy.data.objects.remove(o)
         continue
-    if "BEZEL_1_1" in name:
-        mat = screen
-    elif "COVER_A" in name or "HINGE_PLATE" in name:
-        mat = alu
-    elif "C_COVER_REFER_3" in name:
-        mat = alu_dark
-    elif "KEYBOARD" in name:
-        mat = keycap
+    mat, lid = found
+    if mat is keycap:
         keys.append(o)
-    elif any(k in name for k in ("BEZEL", "LOGO", "FRAME_", "LENS")):
-        mat = black
-    else:
-        mat = alu
     bake_mesh(o, Matrix.Scale(100, 4))
     assign(o, mat)
     if lid:
         o.location = o.location - HINGE
         o.parent = hinge
+
+# The model's card slots are empty, so a plain USB-C card fills the one next to ours.
+SLOT = Vector((14.81, -4.27, -0.7))
+box("usb-c card", (2.6, 2.98, 0.66), SLOT - Vector((1.3, 0, 0)), graphite, 0.02)
+for mat, radius, proud in ((material("port steel", (0.55, 0.55, 0.57), 0.25, 1), 0.16, 0.003), (black, 0.13, 0.006)):
+    port = SLOT + Vector((proud - 0.05, 0, 0))
+    box("port", (0.1, 0.58, 2 * radius), port, mat)
+    for side in (-0.29, 0.29):
+        bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=radius, depth=0.1, rotation=(0, math.pi / 2, 0),
+                                            location=port + Vector((0, side, 0)))
+        assign(bpy.context.object, mat)
 
 ROWS = [
     ["esc"] + [f"F{i}" for i in range(1, 13)] + ["del"],
@@ -97,8 +95,8 @@ ROWS = [
     ["ctrl", "fn", "\u2756", "alt", "", "alt", "ctrl", "<", "^", "v", ">"],
 ]
 bpy.context.view_layer.update()
-caps = sorted((o for o in keys if o.dimensions.x < 12), key=lambda o: -o.location.y)
-legend_mat = material("legend", (0.5, 0.5, 0.52), 0.6)
+caps = sorted(keys, key=lambda o: -o.location.y)
+legend_mat = material("legend", (0.75, 0.75, 0.77), 0.6)
 legend_font = bpy.data.fonts.load(f"{BUILD}/fonts/inter.ttf")
 assert len(caps) == sum(map(len, ROWS)), len(caps)
 for row in ROWS:
@@ -116,6 +114,8 @@ for row in ROWS:
 join(keys, "keyboard")
 
 # ---------- card ----------
+# The laptop file leaves unused materials behind with the names the board looks up.
+bpy.data.orphans_purge(do_recursive=True)
 parts, trace_glow = load_card()
 card = bpy.data.objects.new("card", None)
 card.rotation_mode = "XYZ"
